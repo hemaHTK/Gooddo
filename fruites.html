@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gooddo.in</title>
+</head>
+<style>
+      *{ margin:0;padding:0 ;}
+    html{ height:100%; width:100%;}
+    .header-container {background-color: green;height:70px;display: flex;align-items: center;justify-content: center;
+      .header {display: flex;align-items: center;justify-content: space-between;width: 100%;padding: 0 40px;color:green;box-sizing: border-box;
+      .left {display: flex;align-items: center;gap: 15px;
+          
+          .brand-name {font-size: 35px;font-weight: bold; color: black; letter-spacing: 1px;}
+        }
+        .S { display: flex; align-items: center;flex: 1;margin: 0 40px;
+        input {flex: 1;padding: 10px 12px;border-radius: 5px 0 0 5px;border: none;outline: none; font-size: 16px; }
+
+          .search-btn {padding: 10px 18px;background-color: red;border: none; color: white; font-size: 16px;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+            transition: 0.3s;
+          }
+
+          .search-btn:hover { background-color: whitesmoke;}
+        }
+
+        .right { display: flex;align-items: center; gap: 15px;
+        .header-links { display: flex; align-items: center; gap: 12px;
+
+            a {color: black;font-weight: bold;text-decoration: none; font-size: 18px;
+
+              a:hover {color: white; }
+            }
+          }
+
+          .cart {height: 40px;width: 40px;cursor: pointer; }
+
+          a { padding: 6px 10px; font-weight: bold; font-size: 20px; text-decoration: none; color:black;
+            transition: 0.3s;
+
+            a:hover {color: white;}
+          }
+        }
+      }
+    }
+    
+    #navbar{display: flex;justify-content: space-evenly; position:sticky; height: 30px;width: 100%; background-color: red;padding: 10px; }
+    #navbar a{text-decoration: none;text-align: center;font-size: 20px;}
+    #navbar ul a{ display: inline-block; line-height: 10px;padding: 15px;text-align: center; font-weight: bolder;}
+    #navbar ul a :hover{ color: white;}
+
+    /* Hero Section */
+.hero {
+  background: url('c-g1.jpg')
+    no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+  color:black;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  background-color: #f0a500;
+  color: #111;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.hero .btn:hover {
+  background-color: #fff;
+}
+
+/* Product Section */
+.products {
+  padding: 50px 80px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #333;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 2fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-card img {
+  width: 250px;
+  height: 250px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 1.2em;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  color: #f0a500;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.product-card button {
+  background-color: #111;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #f0a500;
+  color: #111;
+}
+
+    .footer {background-color: #232f3e;color: #fff;padding: 50px 20px 20px;font-family: "Poppins", sans-serif;}
+.footer-container {display: flex;flex-wrap: wrap;justify-content: space-between;gap: 30px;max-width: 1200px;margin: auto;}
+.footer-col { flex: 1 1 220px;}
+.footer h3 {font-size: 1.6em;color: #febd69;margin-bottom: 10px;}
+.footer h4 {font-size: 1.2em;margin-bottom: 10px;border-bottom: 2px solid #febd69;display: inline-block; padding-bottom: 4px;}
+.footer p {line-height: 1.6;color: #ddd;font-size: 0.95em;}
+.footer ul {list-style: none;margin-top: 10px;}
+.footer ul li { margin: 6px 0;}
+.footer ul li a {text-decoration: none;color: #ccc;font-size: 0.95em;transition: color 0.3s;}
+.footer ul li a:hover {color: #febd69;}
+
+/* Newsletter */
+.newsletter {display: flex; margin-top: 10px;}
+.newsletter input {padding: 8px;border: none;border-radius: 4px 0 0 4px;outline: none;flex: 1;}
+.newsletter button {background-color: #febd69;border: none;padding: 8px 15px;border-radius: 0 4px 4px 0;cursor: pointer;font-weight: bold;}
+.newsletter button:hover {background-color: #f3a847;}
+
+/* Social Links */
+.social-links {margin-top: 15px;}
+
+.social-links a {display: inline-block;margin-right: 10px;}
+
+.social-links img {width: 25px; height: 25px; filter: brightness(0) invert(1);transition: transform 0.3s;}
+
+.social-links img:hover {transform: scale(1.2); filter: invert(81%) sepia(50%) saturate(352%) hue-rotate(343deg) brightness(105%) contrast(102%);}
+
+/* Footer Bottom */
+.footer-bottom {text-align: center;border-top: 1px solid #444;padding-top: 15px;margin-top: 30px;font-size: 0.9em;color: #ccc;}
+
+/* Responsive */
+@media (max-width: 768px) {.footer-container {flex-direction: column;text-align: center; }
+
+  .newsletter {flex-direction: column;}
+
+  .newsletter input, .newsletter button {border-radius: 4px;margin: 5px 0;}
+
+  .social-links img {margin: 5px;}
+}
+</style>
+<body>
+   <div class="header-container">
+    <div class="header">
+      <div class="left">
+        
+        <span class="brand-name">Gooddo.in</span>
+      </div>
+
+      <div class="S">
+        <input type="text" placeholder="Search Gooddo.in">
+        <button class="search-btn">🔍</button>
+      </div>
+
+      <div class="right">
+        <div class="header-links">
+          <a href="login1.html">Login</a>
+          <a href="#">Wishlist❤️</a>
+          <a href="">🛒Cart</a>
+        </div>
+        
+        <a href="logout.html">Logout</a>
+      </div>
+    </div>
+  </div>
+        <div id="navbar">
+        <ul>
+            <a href="web3.html">Home</a>
+            <a href="dresses.html">Dresses</a>
+            <a href="fruites.html">Fruits&vegetable</a>
+            <a href="electronics.html">Electronics</a>
+            <a href="skincare.html">Cosmetics</a>
+            <a href="Footwear.html">Footwear</a>
+            <a href="">Orders</a> 
+        </ul>
+
+    </div>
+    <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>🛒 Grocery Festive Deals!</h1>
+      <p>Buy 1 Get 1 Free on all essentials 🍎</p>
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+  </section>
+  <!-- Product Section -->
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="apple.jpg" alt="Product 1">
+        <h3>Apple</h3>
+        <h4>1kg</h4>
+        <p>₹250</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="rice.jpg" alt="Product 2">
+        <h3>Rice</h3>
+        <h4>1kg</h4>
+        <p>₹150</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="sunflower.jpg" alt="Product 3">
+        <h3>Sunflower oil</h3>
+        <h4>1L</h4>
+        <p>₹400</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="tomato.jpg" alt="Product 4">
+        <h3>Tomato</h3>
+        <h4>1kg</h4>
+        <p>₹80</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+        <!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h3>Gooddo.in</h3>
+      <p>Your one-stop online shop for electronics, fashion, and more!  
+         Enjoy fast delivery, secure payments, and 24/7 customer support.</p>
+    </div>
+
+    <!-- Shop Links -->
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">Men’s Fashion</a></li>
+        <li><a href="#">Women’s Fashion</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home & Living</a></li>
+        <li><a href="#">Groceries</a></li>
+      </ul>
+    </div>
+
+    <!-- Help Links -->
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col">
+      <h4>Stay Updated</h4>
+      <p>Subscribe for offers & updates:</p>
+      <form class="newsletter">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <div class="social-links">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384030.png" alt="Instagram"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384028.png" alt="Twitter"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384014.png" alt="YouTube"></a>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2025 Gooddo.in. All Rights Reserved. | Designed with ❤️ by hema</p>
+  </div>
+</footer>
+  
+</body>
+</html>

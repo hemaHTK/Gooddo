@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logout Confirmation</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
+      color: white;
+      text-align: center;
+      background-image: url('login-image.webp');
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 50px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      max-width: 400px;
+      width: 90%;
+      transition: all 0.5s ease;
+    }
+
+    h1 {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: inline-block;
+      background-color: white;
+      color: #ee0979;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 1em;
+      margin: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    label:hover {
+      background-color: #ff6a00;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    input[type="checkbox"] {
+      display: none;
+    }
+
+    /* Show confirmation message when checked */
+    .loggedout {
+      display: none;
+    }
+
+    input[type="checkbox"]:checked ~ .confirm {
+      display: none;
+    }
+
+    input[type="checkbox"]:checked ~ .loggedout {
+      display: block;
+    }
+
+    .quote {
+      font-style: italic;
+      margin-top: 15px;
+      opacity: 0.9;
+    }
+
+    a {
+      color: #fff;
+      text-decoration: underline;
+      font-weight: 500;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <input type="checkbox" id="logoutToggle">
+
+    <!-- Logout confirmation box -->
+    <div class="confirm">
+      <h1>Are you sure you want to log out?</h1>
+      <p>Your session will be closed. You can log in again anytime.</p>
+      <label for="logoutToggle">Yes, Log Out</label>
+      <a href="index.html"><label>No, Go Back</label></a>
+    </div>
+
+    <!-- Logged out message -->
+    <div class="loggedout">
+      <h1>You’ve Successfully Logged Out!</h1>
+      <p>Thank you for visiting our website 💫</p>
+      <div class="quote">"Every exit is an entry somewhere else." – Tom Stoppard</div>
+      <br>
+      <a href="login1.html"><label>Login Again</label></a>
+    </div>
+  </div>
+
+  <footer>© 2025 Gooddo.in | Stay motivated and keep growing 🌟</footer>
+
+</body>
+</html>
